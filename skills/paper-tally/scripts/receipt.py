@@ -51,8 +51,12 @@ def parse_money(s):
     return None
 
 
+def without_vnd_suffix(line):
+    return re.sub(r"(?<=\d)\s*(?:VN[ĐD]|đồng|đ|₫)\s*$", "", line, flags=re.IGNORECASE)
+
+
 def unpack(line):
-    words = line.split()
+    words = without_vnd_suffix(line).split()
     if len(words) < 4:
         return None
     qty, price, amount = map(parse_money, words[-3:])
@@ -92,7 +96,7 @@ def printed_adjustments(lines):
     for line in lines:
         match = re.fullmatch(
             r"(giam gia|chiet khau|thue vat|phi dich vu)\s*:?\s+[-−]?([\d,.]+)(?:\s*(?:vnd|d))?",
-            fold(line.strip()),
+            fold(without_vnd_suffix(line.strip())),
         )
         if match:
             value = parse_money(match[2])
@@ -147,7 +151,7 @@ def assemble(lines, labels):
                 continue
             items.append(item)
         elif tag == "T":
-            tokens = line.split()
+            tokens = without_vnd_suffix(line).split()
             amount = parse_money(tokens[-1]) if tokens else None
             totals.append(amount)
     total = totals[0] if len(totals) == 1 else None

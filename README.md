@@ -8,7 +8,7 @@ In Codex, ask:
 
 > Use the skill installer to install `skills/paper-tally` from `https://github.com/phatnguyen196-solverboiz/paper-tally`.
 
-Start a new turn or session so the agent can discover the skill. For a manual install, download the [standalone skill ZIP](https://github.com/phatnguyen196-solverboiz/paper-tally/releases/download/v1.0.0/paper-tally-skill.zip) and unpack the complete `paper-tally` folder into your agent's skills directory. The same [skill directory](skills/paper-tally) is available in this repository.
+Start a new turn or session so the agent can discover the skill. For a manual install, download the [standalone skill ZIP](https://github.com/phatnguyen196-solverboiz/paper-tally/releases/latest/download/paper-tally-skill.zip) and unpack the complete `paper-tally` folder into your agent's skills directory. The same [skill directory](skills/paper-tally) is available in this repository.
 
 Attach a receipt and try:
 
