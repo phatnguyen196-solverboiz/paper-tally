@@ -1,0 +1,33 @@
+{
+  "receipt": {
+    "currency": "VND",
+    "items": [
+      {
+        "name": "Bánh quế",
+        "quantity": 7,
+        "unit_price": 35500,
+        "line_total": 248500
+      },
+      {
+        "name": "Nước dừa",
+        "quantity": 8,
+        "unit_price": 33500,
+        "line_total": 268000
+      },
+      {
+        "name": "Bột nghệ",
+        "quantity": 7,
+        "unit_price": 5000,
+        "line_total": 35000
+      },
+      {
+        "name": "Hạt điều",
+        "quantity": 8,
+        "unit_price": 34500,
+        "line_total": 276000
+      }
+    ],
+    "total": 827500
+  },
+  "review_flags": []
+}

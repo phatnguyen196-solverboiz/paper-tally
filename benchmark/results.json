@@ -1,0 +1,268 @@
+{
+  "measurement_commit": "63fcc282b0425b87d93a0ff5e20d14c85c419374",
+  "workflow_run": 46847936978,
+  "rules": {
+    "summary": {
+      "images": 30,
+      "field_f1": {
+        "name": 0.9239,
+        "quantity": 0.9239,
+        "unit_price": 0.9239,
+        "line_total": 0.9239
+      },
+      "total_exact": 0.9666666666666667,
+      "document_exact": 0.8,
+      "p95_seconds": 0.2696,
+      "mean_seconds": 0.2396,
+      "flagged_images": 5
+    },
+    "conditions": {
+      "blur": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9444,
+          "quantity": 0.9444,
+          "unit_price": 0.9444,
+          "line_total": 0.9444
+        },
+        "total_exact": 0.8333333333333334,
+        "document_exact": 0.6666666666666666,
+        "p95_seconds": 0.2392,
+        "mean_seconds": 0.2208,
+        "flagged_images": 2
+      },
+      "clean": {
+        "images": 6,
+        "field_f1": {
+          "name": 1.0,
+          "quantity": 1.0,
+          "unit_price": 1.0,
+          "line_total": 1.0
+        },
+        "total_exact": 1.0,
+        "document_exact": 1.0,
+        "p95_seconds": 0.313,
+        "mean_seconds": 0.2494,
+        "flagged_images": 0
+      },
+      "crease": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9524,
+          "quantity": 0.9524,
+          "unit_price": 0.9524,
+          "line_total": 0.9524
+        },
+        "total_exact": 1.0,
+        "document_exact": 0.8333333333333334,
+        "p95_seconds": 0.2583,
+        "mean_seconds": 0.2379,
+        "flagged_images": 0
+      },
+      "dim": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.7895,
+          "quantity": 0.7895,
+          "unit_price": 0.7895,
+          "line_total": 0.7895
+        },
+        "total_exact": 1.0,
+        "document_exact": 0.6666666666666666,
+        "p95_seconds": 0.2693,
+        "mean_seconds": 0.245,
+        "flagged_images": 2
+      },
+      "skew": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9302,
+          "quantity": 0.9302,
+          "unit_price": 0.9302,
+          "line_total": 0.9302
+        },
+        "total_exact": 1.0,
+        "document_exact": 0.8333333333333334,
+        "p95_seconds": 0.2696,
+        "mean_seconds": 0.245,
+        "flagged_images": 1
+      }
+    }
+  },
+  "base": {
+    "summary": {
+      "images": 30,
+      "field_f1": {
+        "name": 0.9239,
+        "quantity": 0.9239,
+        "unit_price": 0.9239,
+        "line_total": 0.9239
+      },
+      "total_exact": 0.0,
+      "document_exact": 0.0,
+      "p95_seconds": 1.3544,
+      "mean_seconds": 1.1783,
+      "flagged_images": 30
+    },
+    "conditions": {
+      "blur": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9444,
+          "quantity": 0.9444,
+          "unit_price": 0.9444,
+          "line_total": 0.9444
+        },
+        "total_exact": 0.0,
+        "document_exact": 0.0,
+        "p95_seconds": 1.2885,
+        "mean_seconds": 1.1219,
+        "flagged_images": 6
+      },
+      "clean": {
+        "images": 6,
+        "field_f1": {
+          "name": 1.0,
+          "quantity": 1.0,
+          "unit_price": 1.0,
+          "line_total": 1.0
+        },
+        "total_exact": 0.0,
+        "document_exact": 0.0,
+        "p95_seconds": 1.3865,
+        "mean_seconds": 1.1908,
+        "flagged_images": 6
+      },
+      "crease": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9524,
+          "quantity": 0.9524,
+          "unit_price": 0.9524,
+          "line_total": 0.9524
+        },
+        "total_exact": 0.0,
+        "document_exact": 0.0,
+        "p95_seconds": 1.2638,
+        "mean_seconds": 1.175,
+        "flagged_images": 6
+      },
+      "dim": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.7895,
+          "quantity": 0.7895,
+          "unit_price": 0.7895,
+          "line_total": 0.7895
+        },
+        "total_exact": 0.0,
+        "document_exact": 0.0,
+        "p95_seconds": 1.3544,
+        "mean_seconds": 1.1898,
+        "flagged_images": 6
+      },
+      "skew": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9302,
+          "quantity": 0.9302,
+          "unit_price": 0.9302,
+          "line_total": 0.9302
+        },
+        "total_exact": 0.0,
+        "document_exact": 0.0,
+        "p95_seconds": 1.334,
+        "mean_seconds": 1.2138,
+        "flagged_images": 6
+      }
+    }
+  },
+  "tuned": {
+    "summary": {
+      "images": 30,
+      "field_f1": {
+        "name": 0.9239,
+        "quantity": 0.9239,
+        "unit_price": 0.9239,
+        "line_total": 0.9239
+      },
+      "total_exact": 0.4,
+      "document_exact": 0.3333333333333333,
+      "p95_seconds": 1.3565,
+      "mean_seconds": 1.1546,
+      "flagged_images": 20
+    },
+    "conditions": {
+      "blur": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9444,
+          "quantity": 0.9444,
+          "unit_price": 0.9444,
+          "line_total": 0.9444
+        },
+        "total_exact": 0.5,
+        "document_exact": 0.3333333333333333,
+        "p95_seconds": 1.2641,
+        "mean_seconds": 1.0978,
+        "flagged_images": 4
+      },
+      "clean": {
+        "images": 6,
+        "field_f1": {
+          "name": 1.0,
+          "quantity": 1.0,
+          "unit_price": 1.0,
+          "line_total": 1.0
+        },
+        "total_exact": 0.5,
+        "document_exact": 0.5,
+        "p95_seconds": 1.3718,
+        "mean_seconds": 1.1701,
+        "flagged_images": 3
+      },
+      "crease": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9524,
+          "quantity": 0.9524,
+          "unit_price": 0.9524,
+          "line_total": 0.9524
+        },
+        "total_exact": 0.3333333333333333,
+        "document_exact": 0.3333333333333333,
+        "p95_seconds": 1.2421,
+        "mean_seconds": 1.1571,
+        "flagged_images": 4
+      },
+      "dim": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.7895,
+          "quantity": 0.7895,
+          "unit_price": 0.7895,
+          "line_total": 0.7895
+        },
+        "total_exact": 0.16666666666666666,
+        "document_exact": 0.0,
+        "p95_seconds": 1.3565,
+        "mean_seconds": 1.1656,
+        "flagged_images": 6
+      },
+      "skew": {
+        "images": 6,
+        "field_f1": {
+          "name": 0.9302,
+          "quantity": 0.9302,
+          "unit_price": 0.9302,
+          "line_total": 0.9302
+        },
+        "total_exact": 0.5,
+        "document_exact": 0.5,
+        "p95_seconds": 1.3011,
+        "mean_seconds": 1.1824,
+        "flagged_images": 3
+      }
+    }
+  }
+}

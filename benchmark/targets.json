@@ -1,0 +1,908 @@
+[
+  {
+    "image": "test-000.jpg",
+    "condition": "clean",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bánh quế",
+          "quantity": 7,
+          "unit_price": 35500,
+          "line_total": 248500
+        },
+        {
+          "name": "Nước dừa",
+          "quantity": 8,
+          "unit_price": 33500,
+          "line_total": 268000
+        },
+        {
+          "name": "Bột nghệ",
+          "quantity": 7,
+          "unit_price": 5000,
+          "line_total": 35000
+        },
+        {
+          "name": "Hạt điều",
+          "quantity": 8,
+          "unit_price": 34500,
+          "line_total": 276000
+        }
+      ],
+      "total": 827500
+    }
+  },
+  {
+    "image": "test-001.jpg",
+    "condition": "skew",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Cà chua",
+          "quantity": 8,
+          "unit_price": 25000,
+          "line_total": 200000
+        },
+        {
+          "name": "Sữa chua",
+          "quantity": 7,
+          "unit_price": 31500,
+          "line_total": 220500
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 6,
+          "unit_price": 40500,
+          "line_total": 243000
+        }
+      ],
+      "total": 663500
+    }
+  },
+  {
+    "image": "test-002.jpg",
+    "condition": "dim",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bánh gạo",
+          "quantity": 7,
+          "unit_price": 8500,
+          "line_total": 59500
+        },
+        {
+          "name": "Bún khô",
+          "quantity": 1,
+          "unit_price": 29000,
+          "line_total": 29000
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 2,
+          "unit_price": 33500,
+          "line_total": 67000
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 6,
+          "unit_price": 2000,
+          "line_total": 12000
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 5,
+          "unit_price": 8500,
+          "line_total": 42500
+        }
+      ],
+      "total": 210000
+    }
+  },
+  {
+    "image": "test-003.jpg",
+    "condition": "blur",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Hạt điều",
+          "quantity": 3,
+          "unit_price": 8500,
+          "line_total": 25500
+        },
+        {
+          "name": "Nước dừa",
+          "quantity": 1,
+          "unit_price": 8500,
+          "line_total": 8500
+        }
+      ],
+      "total": 34000
+    }
+  },
+  {
+    "image": "test-004.jpg",
+    "condition": "crease",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Mật ong",
+          "quantity": 3,
+          "unit_price": 38500,
+          "line_total": 115500
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 1,
+          "unit_price": 2500,
+          "line_total": 2500
+        },
+        {
+          "name": "Bột nghệ",
+          "quantity": 5,
+          "unit_price": 16000,
+          "line_total": 80000
+        }
+      ],
+      "total": 198000
+    }
+  },
+  {
+    "image": "test-005.jpg",
+    "condition": "clean",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bánh quế",
+          "quantity": 8,
+          "unit_price": 20000,
+          "line_total": 160000
+        },
+        {
+          "name": "Sữa chua",
+          "quantity": 8,
+          "unit_price": 18500,
+          "line_total": 148000
+        },
+        {
+          "name": "Bột nghệ",
+          "quantity": 5,
+          "unit_price": 13500,
+          "line_total": 67500
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 6,
+          "unit_price": 39500,
+          "line_total": 237000
+        }
+      ],
+      "total": 612500
+    }
+  },
+  {
+    "image": "test-006.jpg",
+    "condition": "skew",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Sữa chua",
+          "quantity": 8,
+          "unit_price": 15500,
+          "line_total": 124000
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 5,
+          "unit_price": 35000,
+          "line_total": 175000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 6,
+          "unit_price": 22000,
+          "line_total": 132000
+        }
+      ],
+      "total": 431000
+    }
+  },
+  {
+    "image": "test-007.jpg",
+    "condition": "dim",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bún khô",
+          "quantity": 3,
+          "unit_price": 10000,
+          "line_total": 30000
+        },
+        {
+          "name": "Nước dừa",
+          "quantity": 6,
+          "unit_price": 28500,
+          "line_total": 171000
+        }
+      ],
+      "total": 201000
+    }
+  },
+  {
+    "image": "test-008.jpg",
+    "condition": "blur",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bánh quế",
+          "quantity": 1,
+          "unit_price": 30500,
+          "line_total": 30500
+        },
+        {
+          "name": "Bún khô",
+          "quantity": 4,
+          "unit_price": 15000,
+          "line_total": 60000
+        },
+        {
+          "name": "Trà sen",
+          "quantity": 8,
+          "unit_price": 12500,
+          "line_total": 100000
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 8,
+          "unit_price": 11000,
+          "line_total": 88000
+        }
+      ],
+      "total": 278500
+    }
+  },
+  {
+    "image": "test-009.jpg",
+    "condition": "crease",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Trà sen",
+          "quantity": 7,
+          "unit_price": 15000,
+          "line_total": 105000
+        },
+        {
+          "name": "Cà chua",
+          "quantity": 2,
+          "unit_price": 9000,
+          "line_total": 18000
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 7,
+          "unit_price": 9500,
+          "line_total": 66500
+        }
+      ],
+      "total": 189500
+    }
+  },
+  {
+    "image": "test-010.jpg",
+    "condition": "clean",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Sữa chua",
+          "quantity": 2,
+          "unit_price": 21500,
+          "line_total": 43000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 3,
+          "unit_price": 36500,
+          "line_total": 109500
+        }
+      ],
+      "total": 152500
+    }
+  },
+  {
+    "image": "test-011.jpg",
+    "condition": "skew",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Đậu xanh",
+          "quantity": 8,
+          "unit_price": 25000,
+          "line_total": 200000
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 4,
+          "unit_price": 34000,
+          "line_total": 136000
+        },
+        {
+          "name": "Hạt điều",
+          "quantity": 8,
+          "unit_price": 42000,
+          "line_total": 336000
+        }
+      ],
+      "total": 672000
+    }
+  },
+  {
+    "image": "test-012.jpg",
+    "condition": "dim",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Hạt điều",
+          "quantity": 7,
+          "unit_price": 26500,
+          "line_total": 185500
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 8,
+          "unit_price": 7500,
+          "line_total": 60000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 3,
+          "unit_price": 38500,
+          "line_total": 115500
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 5,
+          "unit_price": 9500,
+          "line_total": 47500
+        },
+        {
+          "name": "Trà sen",
+          "quantity": 3,
+          "unit_price": 9500,
+          "line_total": 28500
+        }
+      ],
+      "total": 437000
+    }
+  },
+  {
+    "image": "test-013.jpg",
+    "condition": "blur",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Trà sen",
+          "quantity": 2,
+          "unit_price": 40500,
+          "line_total": 81000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 7,
+          "unit_price": 38000,
+          "line_total": 266000
+        },
+        {
+          "name": "Hạt điều",
+          "quantity": 6,
+          "unit_price": 2000,
+          "line_total": 12000
+        },
+        {
+          "name": "Sữa chua",
+          "quantity": 5,
+          "unit_price": 29500,
+          "line_total": 147500
+        },
+        {
+          "name": "Cà chua",
+          "quantity": 3,
+          "unit_price": 27000,
+          "line_total": 81000
+        }
+      ],
+      "total": 587500
+    }
+  },
+  {
+    "image": "test-014.jpg",
+    "condition": "crease",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Đậu xanh",
+          "quantity": 3,
+          "unit_price": 33500,
+          "line_total": 100500
+        },
+        {
+          "name": "Hạt chia",
+          "quantity": 4,
+          "unit_price": 12000,
+          "line_total": 48000
+        }
+      ],
+      "total": 148500
+    }
+  },
+  {
+    "image": "test-015.jpg",
+    "condition": "clean",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bột nghệ",
+          "quantity": 2,
+          "unit_price": 30500,
+          "line_total": 61000
+        },
+        {
+          "name": "Nước dừa",
+          "quantity": 1,
+          "unit_price": 4500,
+          "line_total": 4500
+        }
+      ],
+      "total": 65500
+    }
+  },
+  {
+    "image": "test-016.jpg",
+    "condition": "skew",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bột nghệ",
+          "quantity": 4,
+          "unit_price": 4500,
+          "line_total": 18000
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 8,
+          "unit_price": 20000,
+          "line_total": 160000
+        },
+        {
+          "name": "Trà sen",
+          "quantity": 8,
+          "unit_price": 34500,
+          "line_total": 276000
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 5,
+          "unit_price": 39500,
+          "line_total": 197500
+        },
+        {
+          "name": "Nước dừa",
+          "quantity": 2,
+          "unit_price": 16500,
+          "line_total": 33000
+        }
+      ],
+      "total": 684500
+    }
+  },
+  {
+    "image": "test-017.jpg",
+    "condition": "dim",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Hạt điều",
+          "quantity": 1,
+          "unit_price": 17500,
+          "line_total": 17500
+        },
+        {
+          "name": "Bún khô",
+          "quantity": 4,
+          "unit_price": 31000,
+          "line_total": 124000
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 8,
+          "unit_price": 20000,
+          "line_total": 160000
+        }
+      ],
+      "total": 301500
+    }
+  },
+  {
+    "image": "test-018.jpg",
+    "condition": "blur",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Mật ong",
+          "quantity": 3,
+          "unit_price": 40500,
+          "line_total": 121500
+        },
+        {
+          "name": "Bột nghệ",
+          "quantity": 6,
+          "unit_price": 37500,
+          "line_total": 225000
+        }
+      ],
+      "total": 346500
+    }
+  },
+  {
+    "image": "test-019.jpg",
+    "condition": "crease",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bánh quế",
+          "quantity": 7,
+          "unit_price": 14500,
+          "line_total": 101500
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 3,
+          "unit_price": 22500,
+          "line_total": 67500
+        },
+        {
+          "name": "Cà chua",
+          "quantity": 1,
+          "unit_price": 6000,
+          "line_total": 6000
+        },
+        {
+          "name": "Bún khô",
+          "quantity": 4,
+          "unit_price": 19000,
+          "line_total": 76000
+        }
+      ],
+      "total": 251000
+    }
+  },
+  {
+    "image": "test-020.jpg",
+    "condition": "clean",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Mật ong",
+          "quantity": 3,
+          "unit_price": 5000,
+          "line_total": 15000
+        },
+        {
+          "name": "Cà chua",
+          "quantity": 6,
+          "unit_price": 32000,
+          "line_total": 192000
+        },
+        {
+          "name": "Nước dừa",
+          "quantity": 3,
+          "unit_price": 17500,
+          "line_total": 52500
+        }
+      ],
+      "total": 259500
+    }
+  },
+  {
+    "image": "test-021.jpg",
+    "condition": "skew",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bún khô",
+          "quantity": 8,
+          "unit_price": 18500,
+          "line_total": 148000
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 5,
+          "unit_price": 26000,
+          "line_total": 130000
+        },
+        {
+          "name": "Hạt điều",
+          "quantity": 5,
+          "unit_price": 32500,
+          "line_total": 162500
+        }
+      ],
+      "total": 440500
+    }
+  },
+  {
+    "image": "test-022.jpg",
+    "condition": "dim",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Nước dừa",
+          "quantity": 2,
+          "unit_price": 31000,
+          "line_total": 62000
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 8,
+          "unit_price": 37500,
+          "line_total": 300000
+        },
+        {
+          "name": "Sữa chua",
+          "quantity": 4,
+          "unit_price": 12500,
+          "line_total": 50000
+        }
+      ],
+      "total": 412000
+    }
+  },
+  {
+    "image": "test-023.jpg",
+    "condition": "blur",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bột nghệ",
+          "quantity": 5,
+          "unit_price": 41000,
+          "line_total": 205000
+        },
+        {
+          "name": "Sữa chua",
+          "quantity": 5,
+          "unit_price": 11000,
+          "line_total": 55000
+        }
+      ],
+      "total": 260000
+    }
+  },
+  {
+    "image": "test-024.jpg",
+    "condition": "crease",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Sữa chua",
+          "quantity": 5,
+          "unit_price": 13000,
+          "line_total": 65000
+        },
+        {
+          "name": "Cà chua",
+          "quantity": 3,
+          "unit_price": 34500,
+          "line_total": 103500
+        },
+        {
+          "name": "Hạt điều",
+          "quantity": 5,
+          "unit_price": 7500,
+          "line_total": 37500
+        },
+        {
+          "name": "Bột nghệ",
+          "quantity": 5,
+          "unit_price": 42000,
+          "line_total": 210000
+        },
+        {
+          "name": "Bánh quế",
+          "quantity": 1,
+          "unit_price": 3000,
+          "line_total": 3000
+        }
+      ],
+      "total": 419000
+    }
+  },
+  {
+    "image": "test-025.jpg",
+    "condition": "clean",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Mật ong",
+          "quantity": 6,
+          "unit_price": 10500,
+          "line_total": 63000
+        },
+        {
+          "name": "Hạt chia",
+          "quantity": 8,
+          "unit_price": 36500,
+          "line_total": 292000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 8,
+          "unit_price": 23500,
+          "line_total": 188000
+        },
+        {
+          "name": "Bún khô",
+          "quantity": 6,
+          "unit_price": 23500,
+          "line_total": 141000
+        }
+      ],
+      "total": 684000
+    }
+  },
+  {
+    "image": "test-026.jpg",
+    "condition": "skew",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Sữa chua",
+          "quantity": 7,
+          "unit_price": 12500,
+          "line_total": 87500
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 1,
+          "unit_price": 40000,
+          "line_total": 40000
+        },
+        {
+          "name": "Bột nghệ",
+          "quantity": 6,
+          "unit_price": 20000,
+          "line_total": 120000
+        },
+        {
+          "name": "Hạt chia",
+          "quantity": 8,
+          "unit_price": 15000,
+          "line_total": 120000
+        },
+        {
+          "name": "Mật ong",
+          "quantity": 4,
+          "unit_price": 33000,
+          "line_total": 132000
+        }
+      ],
+      "total": 499500
+    }
+  },
+  {
+    "image": "test-027.jpg",
+    "condition": "dim",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Hạt điều",
+          "quantity": 4,
+          "unit_price": 24000,
+          "line_total": 96000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 1,
+          "unit_price": 40500,
+          "line_total": 40500
+        }
+      ],
+      "total": 136500
+    }
+  },
+  {
+    "image": "test-028.jpg",
+    "condition": "blur",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Bột nghệ",
+          "quantity": 2,
+          "unit_price": 38500,
+          "line_total": 77000
+        },
+        {
+          "name": "Bánh gạo",
+          "quantity": 3,
+          "unit_price": 16500,
+          "line_total": 49500
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 4,
+          "unit_price": 14000,
+          "line_total": 56000
+        },
+        {
+          "name": "Trà sen",
+          "quantity": 1,
+          "unit_price": 6500,
+          "line_total": 6500
+        }
+      ],
+      "total": 189000
+    }
+  },
+  {
+    "image": "test-029.jpg",
+    "condition": "crease",
+    "truth": {
+      "currency": "VND",
+      "items": [
+        {
+          "name": "Sữa chua",
+          "quantity": 8,
+          "unit_price": 16000,
+          "line_total": 128000
+        },
+        {
+          "name": "Cà chua",
+          "quantity": 8,
+          "unit_price": 10500,
+          "line_total": 84000
+        },
+        {
+          "name": "Bún khô",
+          "quantity": 4,
+          "unit_price": 40500,
+          "line_total": 162000
+        },
+        {
+          "name": "Đậu xanh",
+          "quantity": 7,
+          "unit_price": 3500,
+          "line_total": 24500
+        }
+      ],
+      "total": 398500
+    }
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "base": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "steps": 48,
+  "best_step": 48,
+  "rank": 8,
+  "alpha": 16,
+  "trainable_parameters": 92160,
+  "seed": 13,
+  "train_rows": 867,
+  "validation_rows": 206,
+  "history": [
+    {
+      "step": 0,
+      "line_accuracy": 0.2961165048543689,
+      "cross_entropy": 2.2420750335582253
+    },
+    {
+      "step": 12,
+      "line_accuracy": 0.6116504854368932,
+      "cross_entropy": 0.9101598413245192
+    },
+    {
+      "step": 24,
+      "line_accuracy": 0.9466019417475728,
+      "cross_entropy": 0.473234087228775
+    },
+    {
+      "step": 36,
+      "line_accuracy": 0.9660194174757282,
+      "cross_entropy": 0.15214275832749108
+    },
+    {
+      "step": 48,
+      "line_accuracy": 0.9660194174757282,
+      "cross_entropy": 0.14169518255348346
+    }
+  ],
+  "elapsed_seconds": 110.65
+}

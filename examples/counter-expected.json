@@ -1,0 +1,30 @@
+{
+  "receipt": {
+    "currency": "VND",
+    "items": [
+      {
+        "name": "Trà sen",
+        "quantity": 2,
+        "unit_price": 25000,
+        "line_total": 50000
+      },
+      {
+        "name": "Trà sen",
+        "quantity": 1,
+        "unit_price": 25000,
+        "line_total": 25000
+      },
+      {
+        "name": "Bánh quế",
+        "quantity": 1,
+        "unit_price": null,
+        "line_total": 18000
+      }
+    ],
+    "total": 90000
+  },
+  "review_flags": [
+    "Printed discount: 3000 VND",
+    "Item 3: unreadable unit_price"
+  ]
+}
