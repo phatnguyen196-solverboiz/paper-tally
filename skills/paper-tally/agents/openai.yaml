@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Tally"
+  short_description: "Read Vietnamese receipts into checked JSON"
+  default_prompt: "Use $paper-tally to extract the line items and printed total from this receipt. Flag any unreadable amounts."

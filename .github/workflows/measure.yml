@@ -1,0 +1,50 @@
+name: Train and measure Paper Tally
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      HF_HUB_DISABLE_XET: "1"
+      OMP_NUM_THREADS: "1"
+      OMP_THREAD_LIMIT: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install CPU training and OCR dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y tesseract-ocr-vie fonts-dejavu-core
+          pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-train.txt
+      - run: python -m paper_tally.data
+      - run: python -m paper_tally.train
+      - name: Preserve merged weights for reproducible export
+        uses: actions/upload-artifact@v4
+        with:
+          name: trained-adapter
+          path: |
+            runs/adapter.safetensors
+            runs/training.json
+          retention-days: 2
+      - run: bash tools/measure.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measured-release
+          retention-days: 2
+          path: |
+            runs/tuned.gguf
+            runs/adapter.safetensors
+            runs/SHA256SUMS
+            runs/training.json
+            runs/rules.json
+            runs/base.json
+            runs/tuned.json
+            runs/data/test/*.jpg
